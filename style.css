@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+#Landing-Page {
+  background-color: #d8d8d8;
+}
+
+/* Navigation */
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  background-color: #d8d8d8;
+}
+
+#OwnLogo {
+  display: block;
+  width: 56px;
+}
+
+.nav_link--list {
+  display: flex;
+  list-style: none;
+}
+
+.nav_link {
+  margin: 0 15px;
+}
+
+.nav_link--anchor {
+  color: #242424;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  text-decoration: none;
+}
