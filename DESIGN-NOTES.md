@@ -101,11 +101,13 @@ Hand-drawn K/Y, traced to SVG in `Assets/`:
 - `logo-ink.svg` (in use) · `logo-ink-bold.svg`
 - `logo-stripes.svg` · `logo-stripes-bold.svg`
 
-Dark mode TODO: `filter: invert(1)` on the logo should only apply in dark mode:
+Logo color: set inside the SVG file. Change `fill="currentColor"` to a palette color, e.g. `fill="#20060A"` or `fill="#720000"`.
+
+Dark mode TODO: once the logo is colored, don't use `invert(1)` (dark red would turn cyan). Use this, only in dark mode:
 
 ```css
 .dark-theme #OwnLogo {
-  filter: invert(1);
+  filter: brightness(0) invert(0.92);
 }
 ```
 

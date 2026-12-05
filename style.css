@@ -13,6 +13,11 @@ li {
   list-style: none;
 }
 
+p {
+  line-height: 1.5;
+
+}
+
 .section {
   background-color: rgba(245, 245, 245, 0.5);
   padding: 5px 0;
@@ -20,7 +25,7 @@ li {
 
 .title {
   color: #20060A;
-  font-size: 48px;
+  font-size: 65px;
   font-weight: 400;
   margin-bottom: 16px;
 }
@@ -32,28 +37,46 @@ li {
   background-color: #E8DEDD;
 }
 
+.social_list {
+  display: flex;
+  margin-top: 18px;
+}
+
+.social_link {
+  color: #550204;
+  font-size: 22px;
+  text-decoration: none;
+  margin-right: 24px;
+}
+
+.social_link:hover {
+  color: #720000;
+}
+
 h1,h2 {
   font-family: "Space Grotesk", sans-serif;
   font-weight: 700;
 }
 
 .header {
-  position:absolute;
+  position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   max-width: 1200px;
   width: 100%;
+  padding: 0 24px;
 }
-
-
 
 .header__content {
   font-size: 18px;
-  line-height: 1.7;
+  line-height: 1.5;
   color: #5D292C;
 }
 
+.header__description {
+  color: #5D292C;
+}
 
 
 .title--secondary {
@@ -80,13 +103,14 @@ nav {
   align-items: center;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 16px 24px;
+  padding: 0 24px;
   background-color: #E8DEDD;
 }
 
 #OwnLogo {
+  padding: 18px 0;
   display: block;
-  width: 56px;
+  width: 48px;
 }
 
 .nav_link--list {
@@ -99,7 +123,7 @@ nav {
 }
 
 .nav_link--anchor {
-  color: #242424;
+  color: #20060A;
   font-family: "Space Grotesk", sans-serif;
   font-weight: 500;
   text-decoration: none;
