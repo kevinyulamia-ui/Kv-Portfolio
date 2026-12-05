@@ -6,11 +6,71 @@
 
 body {
   font-family: "Inter", sans-serif;
+  color: #20060A;
 }
 
-#Landing-Page {
-  background-color: #d8d8d8;
+li {
+  list-style: none;
 }
+
+.section {
+  background-color: rgba(245, 245, 245, 0.5);
+  padding: 5px 0;
+}
+
+.title {
+  color: #20060A;
+  font-size: 48px;
+  font-weight: 400;
+  margin-bottom: 16px;
+}
+
+/* Landing Page */
+
+#Landing-Page {
+  min-height: 100vh;
+  background-color: #E8DEDD;
+}
+
+h1,h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+}
+
+.header {
+  position:absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 1200px;
+  width: 100%;
+}
+
+
+
+.header__content {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #5D292C;
+}
+
+
+
+.title--secondary {
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.header__title--highlight {
+  color: #720000;
+}
+
+.header__subtitle--highlight {
+  color: #550204;
+  font-weight: 500;
+}
+
 
 /* Navigation */
 
@@ -21,7 +81,7 @@ nav {
   max-width: 1200px;
   margin: 0 auto;
   padding: 16px 24px;
-  background-color: #d8d8d8;
+  background-color: #E8DEDD;
 }
 
 #OwnLogo {
