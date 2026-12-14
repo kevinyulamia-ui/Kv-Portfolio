@@ -58,16 +58,66 @@ button {
   height: 70px;
   font-size: 36px;
   border-radius: 50%;
-  background-color: #720000;
+  background-color: #720000;  
   color: #fff;
-  transition: background-color 0.3s ease;
+  position: fixed;
+  bottom: 26px;
+  right: 26px;
+}
+
+.mail__btn:hover {
+  background-color: #5e0407;
+  transform: scale(1.1);
+}
+
+.mail__btn {
+  transition: background-color 0.3s ease, transform 0.3s ease;
   border: none;
 }
 
+.scroll {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: scroll 2s ease-in-out infinite;
+}
+
+.scroll__icon {
+  width: 20px;
+  height: 30px;
+  border: 3px solid #550204;
+  border-radius: 50px;
+
+}
+
+.scroll__icon::after {
+  background-color: #550204;
+  content: "";
+  display: flex;
+  width: 4px;
+  height: 9px;
+  border-radius: 50%;
+  margin: 4px auto 0;
+}
+
+.scroll:hover {
+  transform: translateX(-50%) scale(1.1);
+}
+
+@keyframes scroll {
+  0%, 100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  50% {
+    transform: translateX(-50%) translateY(-10px);
+  }
+}
+
 .social_link:hover {
-  color: #720000;
-  transition: color 0.3s ease;
-  transform: scale(1.2);
+  color: #630202;
+  transition: color 0.5s ease;
+  transform: scale(1.4);
 }
 
 h1,h2 {
